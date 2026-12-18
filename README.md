@@ -1,7 +1,7 @@
 # 🎮 Llegar a la CUJAE
 
 <p align="center">
-  <img src="Media/Gameplay.gif" alt="Llegar a la CUJAE Gameplay" width="500" style="height:250px; object-fit:cover; border-radius:20px;"/>
+  <img src="Media/Gameplay.gif" alt="Partida de Llegar a la CUJAE" width="520"/>
 </p>
 
 
@@ -27,7 +27,7 @@
 
 **Llegar a la CUJAE** es un videojuego arcade 2D infinito desarrollado en Unity, inspirado en *Crossy Road*.
 
-El juego representa de forma lúdica como cruzar una avenida para llegar a tiempo a la Universidad Tecnológica de La Habana (CUJAE).  
+El juego representa de forma lúdica cómo cruzar una avenida para llegar a tiempo a la Universidad Tecnológica de La Habana (CUJAE).  
 
 El jugador debe avanzar infinitamente mientras evita vehículos en movimiento, supera obstáculos y trata de alcanzar la mayor puntuación posible.  
 
@@ -59,8 +59,11 @@ El juego combina:
 
 ### 🔹 Ejecutar desde Unity
 1. Clonar el repositorio:
-2. Abrir el proyecto en **Unity 2022.3.14f1**
-3. Ejecutar la escena principal
+   ```bash
+   git clone https://github.com/AndyMartinezAparicio/GotyCujae.git
+   ```
+2. Abrir la carpeta en **Unity 2022.3.14f1** desde Unity Hub.
+3. Abrir la escena `Assets/Scenes/Menu.unity` y pulsar **Play**.
 
 ### 🔹 Descargar Ejecutables 
 
@@ -81,9 +84,9 @@ El juego combina:
 ## 📸 Capturas del Juego
 
 <p align="center">
-  <img src="Media/screenshoot1.png" width="250" style="margin:10px; border-radius:10px;" />
-  <img src="Media/screenshoot2.png" width="250" style="margin:10px; border-radius:10px;" />
-  <img src="Media/screenshoot3.png" width="250" style="margin:10px; border-radius:10px;" />
+  <img src="Media/screenshoot1.png" alt="Captura del juego 1" width="250" />
+  <img src="Media/screenshoot2.png" alt="Captura del juego 2" width="250" />
+  <img src="Media/screenshoot3.png" alt="Captura del juego 3" width="250" />
 </p>
 
 
@@ -93,19 +96,19 @@ El juego combina:
 
 <p align="center">
   <a href="https://github.com/AndyMartinezAparicio">
-    <img src="https://github.com/AndyMartinezAparicio.png" width="80px;" style="border-radius:50%; margin:20;" />
+    <img src="https://github.com/AndyMartinezAparicio.png" width="80px;" />
   </a>
   <a href="https://github.com/DaryllLorenzo">
-    <img src="https://github.com/DaryllLorenzo.png" width="80px;" style="border-radius:50%; margin:20;" />
+    <img src="https://github.com/DaryllLorenzo.png" width="80px;" />
   </a>
   <a href="https://github.com/Leyderhr">
-    <img src="https://github.com/Leyderhr.png" width="80px;" style="border-radius:50%; margin:20;" />
+    <img src="https://github.com/Leyderhr.png" width="80px;" />
   </a>
   <a href="https://github.com/DnsSera">
-    <img src="https://github.com/DnsSera.png" width="80px;" style="border-radius:50%; margin:20;" />
+    <img src="https://github.com/DnsSera.png" width="80px;" />
   </a>
   <a href="https://github.com/Marceloski1">
-    <img src="https://github.com/Marceloski1.png" width="80px;" style="border-radius:50%; margin:20;" />
+    <img src="https://github.com/Marceloski1.png" width="80px;" />
   </a>
 </p>
 
